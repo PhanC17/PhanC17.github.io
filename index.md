@@ -6,7 +6,8 @@
 **Education** - BS (2023) in Human Biology from University of California - San Diego; MS (ongoing) in Business Analytics from California State University San Marcos
 
 ## Projects
-[The Making of this Site](./Portfolio_Creation)
+[The Making of this Site](./Portfolio_Creation)  
+[OM 620 Assignments](./assignments620)
 
 ## Work Experience
 ### Salaried Work
