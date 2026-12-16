@@ -37,6 +37,14 @@ where assuming a normal distribution of quantity demand, **z<sub>α</sub>** is t
 
 We created new columns to find the safety stock levels of each SKUs at three service level coefficients: 75%, 90%, and 95%. Each column uses the quantity standard deviation and the average lead time for the respective SKU plugged into the above formula. That way, in combination with the z-score that can be found on a z-table, we can easily calculate the safety stock levels for the MTS SKUs at three different service levels.
 
-![alt text](/image/assign_images/ss_norm.png "Sample of Safety Stock Values")
+![alt text](/image/assign_images/ss_norm.png "Sample of Safety Stock Values")  
+
+We also practiced using SQL to do the same calculation from access to a database file. Using SQLite3, we used SQL queries to pull specific data from the database and then use the resulting tables to calculate safety stock values.  
+
+Because the table included information about different production times for each SKU, we can use a modified safety stock equation:
+#### SS = z<sub>α</sub> * √(L * σ<sub>D</sub><sup>2</sup> * D * σ<sub>L</sub><sup>2</sup>)
+which takes the variance in production time into account. We then used normal z-scores to calculate te safety stock levels at the 80%, 90%, and 95% service level coefficients.
+
+![alt text](/image/assign_images/sql_ss_norm.png "Sample of Safety Stock Values using SQL")
 
 [← Home](phanc17.github.io)
