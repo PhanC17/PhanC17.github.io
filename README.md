@@ -1,4 +1,4 @@
-# PhanC17.github.io
+# [PhanC17.github.io](https://phanc17.github.io)
 
 E-portfolio webpage made for class OM 620 at CSUSM
 
