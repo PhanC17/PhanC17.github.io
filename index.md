@@ -7,7 +7,8 @@
 
 ## Projects
 [The Making of this Site](./Portfolio_Creation)  
-[OM 620 Assignments](./assignments620)
+[OM 620 Assignments](./assignments620)  
+[OM 621 Assignments](./assignments621)
 
 ## Work Experience
 ### Salaried Work
